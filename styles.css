@@ -1,0 +1,158 @@
+.dark-theme {
+    background-color: #0a0a0a;
+    min-height: 100vh;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-title {
+    font-weight: 300;
+    letter-spacing: 3px;
+    color: #ffffff;
+    margin-bottom: 0;
+}
+
+.app-subtitle {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.dark-card {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.dark-input {
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    color: #e0e0e0;
+}
+
+.dark-input:focus {
+    background-color: #2a2a2a;
+    border-color: #666;
+    color: #e0e0e0;
+    box-shadow: 0 0 0 0.2rem rgba(100, 100, 100, 0.25);
+}
+
+.btn-dark {
+    background-color: #333;
+    border-color: #444;
+}
+
+.btn-dark:hover {
+    background-color: #444;
+    border-color: #555;
+}
+
+.btn-outline-dark {
+    color: #aaa;
+    border-color: #444;
+}
+
+.btn-outline-dark:hover, .btn-outline-dark.active {
+    background-color: #333;
+    border-color: #555;
+    color: #fff;
+}
+
+.list-group-item {
+    background-color: #2a2a2a;
+    border: 1px solid #333;
+    color: #e0e0e0;
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    transition: all 0.2s;
+}
+
+.list-group-item:hover {
+    background-color: #2f2f2f;
+}
+
+.task-content {
+    flex-grow: 1;
+    margin-left: 10px;
+}
+
+.task-completed .task-content {
+    text-decoration: line-through;
+    color: #777;
+}
+
+.task-actions {
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.list-group-item:hover .task-actions {
+    opacity: 1;
+}
+
+.task-checkbox {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid #555;
+    background-color: transparent;
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    position: relative;
+}
+
+.task-checkbox:checked {
+    background-color: #4CAF50;
+    border-color: #4CAF50;
+}
+
+.task-checkbox:checked::after {
+    content: '✓';
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 12px;
+}
+
+.edit-input {
+    background-color: transparent;
+    border: 1px solid #555;
+    color: #e0e0e0;
+    width: 100%;
+    padding: 5px;
+}
+
+.task-stats {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+}
+
+.empty-state i {
+    font-size: 48px;
+    margin-bottom: 10px;
+    opacity: 0.5;
+}
+
+@media (max-width: 576px) {
+    .container-fluid {
+        padding: 10px;
+    }
+    
+    .app-title {
+        font-size: 1.5rem;
+    }
+    
+    .task-actions {
+        opacity: 1;
+    }
+}
